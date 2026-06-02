@@ -1,0 +1,15 @@
+javac Huffman.java
+
+java Huffman encode test1.txt test1.huf
+
+java Huffman decode test1.huf test1_decoded.txt
+
+java Huffman encode test2.txt test2.huf
+
+java Huffman decode test2.huf test2_decoded.txt
+
+java Huffman encode Huffman.class huffman_class.huf
+
+java Huffman decode huffman_class.huf Huffman.class
+
+java Huffman
